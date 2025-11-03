@@ -1,0 +1,521 @@
+[
+  {
+    "InteractionID": "int_0",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Billing": 3,
+      "Upgrades": 3,
+      "Installation": 3,
+      "General": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 0.98
+  },
+  {
+    "InteractionID": "int_1",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Installation": 1
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 0.67
+  },
+  {
+    "InteractionID": "int_2",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Returns": 3,
+      "General": 3,
+      "Sales": 1
+    },
+    "PriorityScore": 9,
+    "SimulatedComplexity": 0.92
+  },
+  {
+    "InteractionID": "int_3",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Upgrades": 2
+    },
+    "PriorityScore": 4,
+    "SimulatedComplexity": 0.99
+  },
+  {
+    "InteractionID": "int_4",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Technical_Support": 3,
+      "Upgrades": 2,
+      "Billing": 1,
+      "Installation": 2
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 1.26
+  },
+  {
+    "InteractionID": "int_5",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Upgrades": 1,
+      "Product_Info": 3
+    },
+    "PriorityScore": 3,
+    "SimulatedComplexity": 1.59
+  },
+  {
+    "InteractionID": "int_6",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "General": 3,
+      "Billing": 1,
+      "Returns": 1,
+      "Installation": 3
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 1.81
+  },
+  {
+    "InteractionID": "int_7",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Sales": 3,
+      "Installation": 1,
+      "General": 3,
+      "Returns": 2
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.15
+  },
+  {
+    "InteractionID": "int_8",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Sales": 1
+    },
+    "PriorityScore": 8,
+    "SimulatedComplexity": 0.79
+  },
+  {
+    "InteractionID": "int_9",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Returns": 3
+    },
+    "PriorityScore": 9,
+    "SimulatedComplexity": 0.85
+  },
+  {
+    "InteractionID": "int_10",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Product_Info": 1
+    },
+    "PriorityScore": 9,
+    "SimulatedComplexity": 1.53
+  },
+  {
+    "InteractionID": "int_11",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Upgrades": 1
+    },
+    "PriorityScore": 5,
+    "SimulatedComplexity": 1.4
+  },
+  {
+    "InteractionID": "int_12",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Complaints": 2,
+      "Sales": 2
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.43
+  },
+  {
+    "InteractionID": "int_13",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Billing": 1,
+      "Product_Info": 2,
+      "Sales": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 0.65
+  },
+  {
+    "InteractionID": "int_14",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Returns": 3,
+      "General": 1,
+      "Technical_Support": 1
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 1.88
+  },
+  {
+    "InteractionID": "int_15",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Complaints": 1
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 1.04
+  },
+  {
+    "InteractionID": "int_16",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Product_Info": 2,
+      "Order_Management": 1
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 0.9
+  },
+  {
+    "InteractionID": "int_17",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Returns": 1
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 0.56
+  },
+  {
+    "InteractionID": "int_18",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Technical_Support": 1,
+      "Product_Info": 2,
+      "Order_Management": 1
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 0.64
+  },
+  {
+    "InteractionID": "int_19",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Complaints": 3,
+      "Upgrades": 1,
+      "Technical_Support": 2
+    },
+    "PriorityScore": 3,
+    "SimulatedComplexity": 1.95
+  },
+  {
+    "InteractionID": "int_20",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Product_Info": 3,
+      "Billing": 3
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 0.68
+  },
+  {
+    "InteractionID": "int_21",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Order_Management": 1,
+      "Installation": 2
+    },
+    "PriorityScore": 8,
+    "SimulatedComplexity": 1.3
+  },
+  {
+    "InteractionID": "int_22",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Upgrades": 1,
+      "Billing": 3
+    },
+    "PriorityScore": 5,
+    "SimulatedComplexity": 0.82
+  },
+  {
+    "InteractionID": "int_23",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "General": 3,
+      "Returns": 2,
+      "Sales": 1,
+      "Upgrades": 3
+    },
+    "PriorityScore": 2,
+    "SimulatedComplexity": 1.81
+  },
+  {
+    "InteractionID": "int_24",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Complaints": 2,
+      "Order_Management": 1,
+      "Upgrades": 3
+    },
+    "PriorityScore": 2,
+    "SimulatedComplexity": 1.25
+  },
+  {
+    "InteractionID": "int_25",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Installation": 2,
+      "Technical_Support": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.45
+  },
+  {
+    "InteractionID": "int_26",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "General": 2
+    },
+    "PriorityScore": 9,
+    "SimulatedComplexity": 0.61
+  },
+  {
+    "InteractionID": "int_27",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Complaints": 2,
+      "Order_Management": 1,
+      "Billing": 1,
+      "Installation": 2
+    },
+    "PriorityScore": 3,
+    "SimulatedComplexity": 1.91
+  },
+  {
+    "InteractionID": "int_28",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Billing": 3,
+      "Upgrades": 2,
+      "Product_Info": 2,
+      "Sales": 1
+    },
+    "PriorityScore": 8,
+    "SimulatedComplexity": 1.68
+  },
+  {
+    "InteractionID": "int_29",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Order_Management": 2
+    },
+    "PriorityScore": 4,
+    "SimulatedComplexity": 0.53
+  },
+  {
+    "InteractionID": "int_30",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Installation": 1,
+      "Upgrades": 2,
+      "Complaints": 1
+    },
+    "PriorityScore": 3,
+    "SimulatedComplexity": 1.74
+  },
+  {
+    "InteractionID": "int_31",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Technical_Support": 1
+    },
+    "PriorityScore": 5,
+    "SimulatedComplexity": 1.59
+  },
+  {
+    "InteractionID": "int_32",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Product_Info": 3,
+      "Upgrades": 2,
+      "Sales": 2,
+      "Complaints": 3
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 1.82
+  },
+  {
+    "InteractionID": "int_33",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Upgrades": 2,
+      "Complaints": 1,
+      "Technical_Support": 3,
+      "Product_Info": 3
+    },
+    "PriorityScore": 10,
+    "SimulatedComplexity": 0.71
+  },
+  {
+    "InteractionID": "int_34",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Upgrades": 1,
+      "Sales": 1,
+      "Complaints": 1
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.49
+  },
+  {
+    "InteractionID": "int_35",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Installation": 2,
+      "Sales": 1
+    },
+    "PriorityScore": 3,
+    "SimulatedComplexity": 1.56
+  },
+  {
+    "InteractionID": "int_36",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Returns": 2,
+      "Technical_Support": 3
+    },
+    "PriorityScore": 1,
+    "SimulatedComplexity": 1.17
+  },
+  {
+    "InteractionID": "int_37",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Returns": 1,
+      "Installation": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.67
+  },
+  {
+    "InteractionID": "int_38",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Upgrades": 1,
+      "Sales": 2,
+      "Order_Management": 3,
+      "Complaints": 3
+    },
+    "PriorityScore": 8,
+    "SimulatedComplexity": 1.43
+  },
+  {
+    "InteractionID": "int_39",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Upgrades": 1,
+      "General": 1,
+      "Billing": 1
+    },
+    "PriorityScore": 2,
+    "SimulatedComplexity": 0.55
+  },
+  {
+    "InteractionID": "int_40",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Returns": 2
+    },
+    "PriorityScore": 2,
+    "SimulatedComplexity": 1.3
+  },
+  {
+    "InteractionID": "int_41",
+    "Channel": "Chat",
+    "RequiredSkills": {
+      "Billing": 1,
+      "Returns": 3,
+      "General": 3,
+      "Technical_Support": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.81
+  },
+  {
+    "InteractionID": "int_42",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "General": 1,
+      "Returns": 3
+    },
+    "PriorityScore": 5,
+    "SimulatedComplexity": 0.61
+  },
+  {
+    "InteractionID": "int_43",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Sales": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.53
+  },
+  {
+    "InteractionID": "int_44",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Billing": 2,
+      "Product_Info": 2,
+      "Installation": 3,
+      "General": 3
+    },
+    "PriorityScore": 2,
+    "SimulatedComplexity": 1.06
+  },
+  {
+    "InteractionID": "int_45",
+    "Channel": "Email",
+    "RequiredSkills": {
+      "Billing": 3
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 0.96
+  },
+  {
+    "InteractionID": "int_46",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Technical_Support": 1,
+      "Upgrades": 1
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 0.82
+  },
+  {
+    "InteractionID": "int_47",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Billing": 2
+    },
+    "PriorityScore": 6,
+    "SimulatedComplexity": 1.06
+  },
+  {
+    "InteractionID": "int_48",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "General": 1,
+      "Product_Info": 3
+    },
+    "PriorityScore": 8,
+    "SimulatedComplexity": 0.94
+  },
+  {
+    "InteractionID": "int_49",
+    "Channel": "Voice",
+    "RequiredSkills": {
+      "Order_Management": 3,
+      "Returns": 1,
+      "Upgrades": 1
+    },
+    "PriorityScore": 7,
+    "SimulatedComplexity": 1.64
+  }
+]

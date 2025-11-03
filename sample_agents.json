@@ -1,0 +1,3102 @@
+[
+  {
+    "AgentID": "agent_0",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 5,
+      "Complaints": 2,
+      "Product_Info": 2,
+      "Order_Management": 4,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 240.82,
+      "AvgPCS": 3.45
+    },
+    "LastAvailableTs": "2025-11-03T15:37:35.507047"
+  },
+  {
+    "AgentID": "agent_1",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 4,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 366.72,
+      "AvgPCS": 3.37
+    },
+    "LastAvailableTs": "2025-11-03T15:52:35.507100"
+  },
+  {
+    "AgentID": "agent_2",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 3,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 5,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 378.31,
+      "AvgPCS": 4.39
+    },
+    "LastAvailableTs": "2025-11-03T15:55:35.507114"
+  },
+  {
+    "AgentID": "agent_3",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 4,
+      "Sales": 4,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 5,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 5,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 232.61,
+      "AvgPCS": 4.94
+    },
+    "LastAvailableTs": "2025-11-03T15:10:35.507125"
+  },
+  {
+    "AgentID": "agent_4",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 4,
+      "Product_Info": 5,
+      "Order_Management": 4,
+      "Installation": 5,
+      "Upgrades": 1,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 509.38,
+      "AvgPCS": 5.0
+    },
+    "LastAvailableTs": "2025-11-03T15:55:35.507136"
+  },
+  {
+    "AgentID": "agent_5",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 5,
+      "Sales": 4,
+      "Returns": 4,
+      "Complaints": 4,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 1,
+      "Upgrades": 1,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 121.54,
+      "AvgPCS": 3.04
+    },
+    "LastAvailableTs": "2025-11-03T15:24:35.507149"
+  },
+  {
+    "AgentID": "agent_6",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 1,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 5,
+      "Installation": 4,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 507.6,
+      "AvgPCS": 4.71
+    },
+    "LastAvailableTs": "2025-11-02T23:53:35.507160"
+  },
+  {
+    "AgentID": "agent_7",
+    "State": "Offline",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 4,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 203.57,
+      "AvgPCS": 3.52
+    },
+    "LastAvailableTs": "2025-11-03T11:26:35.507172"
+  },
+  {
+    "AgentID": "agent_8",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 348.14,
+      "AvgPCS": 4.73
+    },
+    "LastAvailableTs": "2025-11-03T15:37:35.507182"
+  },
+  {
+    "AgentID": "agent_9",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 5,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 2,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 88.47,
+      "AvgPCS": 4.49
+    },
+    "LastAvailableTs": "2025-11-03T15:17:35.507196"
+  },
+  {
+    "AgentID": "agent_10",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 5,
+      "Sales": 2,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 4,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 209.65,
+      "AvgPCS": 4.46
+    },
+    "LastAvailableTs": "2025-11-03T15:51:35.507207"
+  },
+  {
+    "AgentID": "agent_11",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 5,
+      "Sales": 4,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 3,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 510.14,
+      "AvgPCS": 3.39
+    },
+    "LastAvailableTs": "2025-11-03T15:38:35.507216"
+  },
+  {
+    "AgentID": "agent_12",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 3,
+      "Complaints": 5,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 1,
+      "Upgrades": 3,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 223.42,
+      "AvgPCS": 4.23
+    },
+    "LastAvailableTs": "2025-11-03T15:14:35.507225"
+  },
+  {
+    "AgentID": "agent_13",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 1,
+      "Sales": 4,
+      "Returns": 3,
+      "Complaints": 5,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 2,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 0,
+      "Email": 5
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 361.74,
+      "AvgPCS": 3.3
+    },
+    "LastAvailableTs": "2025-11-03T13:19:35.507236"
+  },
+  {
+    "AgentID": "agent_14",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 485.47,
+      "AvgPCS": 4.5
+    },
+    "LastAvailableTs": "2025-11-03T15:28:35.507248"
+  },
+  {
+    "AgentID": "agent_15",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 4,
+      "Returns": 2,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 2,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 226.72,
+      "AvgPCS": 4.43
+    },
+    "LastAvailableTs": "2025-11-03T15:49:35.507259"
+  },
+  {
+    "AgentID": "agent_16",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 3,
+      "Complaints": 2,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 1,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 303.48,
+      "AvgPCS": 3.9
+    },
+    "LastAvailableTs": "2025-11-03T15:18:35.507268"
+  },
+  {
+    "AgentID": "agent_17",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 1,
+      "Sales": 3,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 2,
+      "Order_Management": 4,
+      "Installation": 2,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 3,
+      "Email": 4
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 548.18,
+      "AvgPCS": 4.2
+    },
+    "LastAvailableTs": "2025-11-03T13:36:35.507280"
+  },
+  {
+    "AgentID": "agent_18",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 223.74,
+      "AvgPCS": 4.88
+    },
+    "LastAvailableTs": "2025-11-03T15:46:35.507290"
+  },
+  {
+    "AgentID": "agent_19",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 5,
+      "Sales": 2,
+      "Returns": 5,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 65.51,
+      "AvgPCS": 4.74
+    },
+    "LastAvailableTs": "2025-11-03T16:01:35.507300"
+  },
+  {
+    "AgentID": "agent_20",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 1,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 3,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 242.9,
+      "AvgPCS": 3.29
+    },
+    "LastAvailableTs": "2025-11-03T15:05:35.507309"
+  },
+  {
+    "AgentID": "agent_21",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 4,
+      "Complaints": 4,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 1,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 436.31,
+      "AvgPCS": 4.12
+    },
+    "LastAvailableTs": "2025-11-03T15:20:35.507318"
+  },
+  {
+    "AgentID": "agent_22",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 5,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 4,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 100.44,
+      "AvgPCS": 3.31
+    },
+    "LastAvailableTs": "2025-11-03T15:20:35.507328"
+  },
+  {
+    "AgentID": "agent_23",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 1,
+      "Sales": 5,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 5,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 393.88,
+      "AvgPCS": 4.66
+    },
+    "LastAvailableTs": "2025-11-03T15:44:35.507339"
+  },
+  {
+    "AgentID": "agent_24",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 1,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 2,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 392.29,
+      "AvgPCS": 4.0
+    },
+    "LastAvailableTs": "2025-11-03T15:58:35.507349"
+  },
+  {
+    "AgentID": "agent_25",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 2,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 2,
+      "Order_Management": 1,
+      "Installation": 1,
+      "Upgrades": 2,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 508.07,
+      "AvgPCS": 4.16
+    },
+    "LastAvailableTs": "2025-11-03T15:16:35.507360"
+  },
+  {
+    "AgentID": "agent_26",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 4,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 567.29,
+      "AvgPCS": 3.52
+    },
+    "LastAvailableTs": "2025-11-03T15:26:35.507369"
+  },
+  {
+    "AgentID": "agent_27",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 1,
+      "Sales": 5,
+      "Returns": 3,
+      "Complaints": 5,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 0,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 566.51,
+      "AvgPCS": 4.08
+    },
+    "LastAvailableTs": "2025-11-03T15:50:35.507382"
+  },
+  {
+    "AgentID": "agent_28",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 4,
+      "Complaints": 1,
+      "Product_Info": 3,
+      "Order_Management": 4,
+      "Installation": 2,
+      "Upgrades": 4,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 304.93,
+      "AvgPCS": 3.42
+    },
+    "LastAvailableTs": "2025-11-03T15:26:35.507392"
+  },
+  {
+    "AgentID": "agent_29",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 1,
+      "Complaints": 5,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 4,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 232.96,
+      "AvgPCS": 4.27
+    },
+    "LastAvailableTs": "2025-11-03T15:06:35.507402"
+  },
+  {
+    "AgentID": "agent_30",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 2,
+      "Order_Management": 4,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 128.19,
+      "AvgPCS": 4.12
+    },
+    "LastAvailableTs": "2025-11-03T04:28:35.507413"
+  },
+  {
+    "AgentID": "agent_31",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 2,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 1,
+      "Order_Management": 5,
+      "Installation": 5,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 351.35,
+      "AvgPCS": 3.92
+    },
+    "LastAvailableTs": "2025-11-03T15:38:35.507423"
+  },
+  {
+    "AgentID": "agent_32",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 5,
+      "Returns": 2,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 4,
+      "Upgrades": 1,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 238.66,
+      "AvgPCS": 4.85
+    },
+    "LastAvailableTs": "2025-11-03T15:43:35.507433"
+  },
+  {
+    "AgentID": "agent_33",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 4,
+      "Returns": 4,
+      "Complaints": 4,
+      "Product_Info": 3,
+      "Order_Management": 3,
+      "Installation": 1,
+      "Upgrades": 3,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 241.73,
+      "AvgPCS": 4.28
+    },
+    "LastAvailableTs": "2025-11-03T15:23:35.507443"
+  },
+  {
+    "AgentID": "agent_34",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 5,
+      "Sales": 1,
+      "Returns": 5,
+      "Complaints": 5,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 289.08,
+      "AvgPCS": 4.22
+    },
+    "LastAvailableTs": "2025-11-03T15:36:35.507454"
+  },
+  {
+    "AgentID": "agent_35",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 3,
+      "Complaints": 4,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 272.89,
+      "AvgPCS": 4.3
+    },
+    "LastAvailableTs": "2025-11-02T18:01:35.507463"
+  },
+  {
+    "AgentID": "agent_36",
+    "State": "Training",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 5,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 4,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 206.99,
+      "AvgPCS": 3.4
+    },
+    "LastAvailableTs": "2025-11-03T01:01:35.507473"
+  },
+  {
+    "AgentID": "agent_37",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 2,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 2,
+      "Installation": 2,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 200.69,
+      "AvgPCS": 3.95
+    },
+    "LastAvailableTs": "2025-11-03T15:29:35.507483"
+  },
+  {
+    "AgentID": "agent_38",
+    "State": "Offline",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 3,
+      "Order_Management": 5,
+      "Installation": 1,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 262.29,
+      "AvgPCS": 3.12
+    },
+    "LastAvailableTs": "2025-11-03T13:11:35.507493"
+  },
+  {
+    "AgentID": "agent_39",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 3,
+      "Sales": 1,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 251.25,
+      "AvgPCS": 4.2
+    },
+    "LastAvailableTs": "2025-11-03T15:24:35.507503"
+  },
+  {
+    "AgentID": "agent_40",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 3,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 5,
+      "Order_Management": 4,
+      "Installation": 2,
+      "Upgrades": 3,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 143.86,
+      "AvgPCS": 4.46
+    },
+    "LastAvailableTs": "2025-11-03T15:41:35.507513"
+  },
+  {
+    "AgentID": "agent_41",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 1,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 4,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 154.71,
+      "AvgPCS": 4.99
+    },
+    "LastAvailableTs": "2025-11-03T12:19:35.507524"
+  },
+  {
+    "AgentID": "agent_42",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 3,
+      "Returns": 1,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 3,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 246.7,
+      "AvgPCS": 4.01
+    },
+    "LastAvailableTs": "2025-11-03T15:12:35.507533"
+  },
+  {
+    "AgentID": "agent_43",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 4,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 480.76,
+      "AvgPCS": 4.82
+    },
+    "LastAvailableTs": "2025-11-03T15:37:35.507543"
+  },
+  {
+    "AgentID": "agent_44",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 4,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 2,
+      "Order_Management": 4,
+      "Installation": 3,
+      "Upgrades": 2,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 554.27,
+      "AvgPCS": 3.18
+    },
+    "LastAvailableTs": "2025-11-03T15:16:35.507553"
+  },
+  {
+    "AgentID": "agent_45",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 3,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 556.43,
+      "AvgPCS": 3.4
+    },
+    "LastAvailableTs": "2025-11-03T15:26:35.507563"
+  },
+  {
+    "AgentID": "agent_46",
+    "State": "Offline",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 4,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 146.42,
+      "AvgPCS": 4.79
+    },
+    "LastAvailableTs": "2025-11-02T19:02:35.507572"
+  },
+  {
+    "AgentID": "agent_47",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 5,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 224.73,
+      "AvgPCS": 3.56
+    },
+    "LastAvailableTs": "2025-11-03T15:50:35.507582"
+  },
+  {
+    "AgentID": "agent_48",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 3,
+      "Sales": 3,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 4,
+      "Upgrades": 3,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 544.07,
+      "AvgPCS": 3.64
+    },
+    "LastAvailableTs": "2025-11-03T15:45:35.507592"
+  },
+  {
+    "AgentID": "agent_49",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 2,
+      "Sales": 4,
+      "Returns": 3,
+      "Complaints": 5,
+      "Product_Info": 5,
+      "Order_Management": 4,
+      "Installation": 2,
+      "Upgrades": 1,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 562.23,
+      "AvgPCS": 4.24
+    },
+    "LastAvailableTs": "2025-11-03T12:39:35.507602"
+  },
+  {
+    "AgentID": "agent_50",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 2,
+      "Order_Management": 4,
+      "Installation": 1,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 281.35,
+      "AvgPCS": 4.23
+    },
+    "LastAvailableTs": "2025-11-03T15:23:35.507612"
+  },
+  {
+    "AgentID": "agent_51",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 4,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 5,
+      "Installation": 5,
+      "Upgrades": 2,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 126.32,
+      "AvgPCS": 4.3
+    },
+    "LastAvailableTs": "2025-11-03T15:24:35.507623"
+  },
+  {
+    "AgentID": "agent_52",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 2,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 84.95,
+      "AvgPCS": 3.64
+    },
+    "LastAvailableTs": "2025-11-03T15:08:35.507633"
+  },
+  {
+    "AgentID": "agent_53",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 2,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 586.33,
+      "AvgPCS": 4.48
+    },
+    "LastAvailableTs": "2025-11-03T15:27:35.507644"
+  },
+  {
+    "AgentID": "agent_54",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 1,
+      "Sales": 1,
+      "Returns": 2,
+      "Complaints": 3,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 417.93,
+      "AvgPCS": 4.61
+    },
+    "LastAvailableTs": "2025-11-03T15:45:35.507653"
+  },
+  {
+    "AgentID": "agent_55",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 5,
+      "Complaints": 2,
+      "Product_Info": 2,
+      "Order_Management": 1,
+      "Installation": 2,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 566.73,
+      "AvgPCS": 4.24
+    },
+    "LastAvailableTs": "2025-11-03T15:25:35.507662"
+  },
+  {
+    "AgentID": "agent_56",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 3,
+      "Sales": 1,
+      "Returns": 1,
+      "Complaints": 5,
+      "Product_Info": 2,
+      "Order_Management": 2,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 431.9,
+      "AvgPCS": 3.85
+    },
+    "LastAvailableTs": "2025-11-03T15:38:35.507671"
+  },
+  {
+    "AgentID": "agent_57",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 1,
+      "Sales": 1,
+      "Returns": 4,
+      "Complaints": 4,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 3,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 163.64,
+      "AvgPCS": 4.57
+    },
+    "LastAvailableTs": "2025-11-03T15:11:35.507682"
+  },
+  {
+    "AgentID": "agent_58",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 3,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 4,
+      "Product_Info": 1,
+      "Order_Management": 4,
+      "Installation": 1,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 347.95,
+      "AvgPCS": 3.21
+    },
+    "LastAvailableTs": "2025-11-03T15:36:35.507693"
+  },
+  {
+    "AgentID": "agent_59",
+    "State": "Training",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 4,
+      "Installation": 4,
+      "Upgrades": 5,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 275.15,
+      "AvgPCS": 4.13
+    },
+    "LastAvailableTs": "2025-11-03T02:05:35.507702"
+  },
+  {
+    "AgentID": "agent_60",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 2,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 3,
+      "Product_Info": 4,
+      "Order_Management": 2,
+      "Installation": 1,
+      "Upgrades": 5,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 2,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 421.25,
+      "AvgPCS": 4.06
+    },
+    "LastAvailableTs": "2025-11-03T15:44:35.507713"
+  },
+  {
+    "AgentID": "agent_61",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 1,
+      "Sales": 4,
+      "Returns": 2,
+      "Complaints": 4,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 5,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 134.08,
+      "AvgPCS": 4.27
+    },
+    "LastAvailableTs": "2025-11-03T15:39:35.507725"
+  },
+  {
+    "AgentID": "agent_62",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 1,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 4,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 2,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 120.7,
+      "AvgPCS": 4.09
+    },
+    "LastAvailableTs": "2025-11-03T15:39:35.507734"
+  },
+  {
+    "AgentID": "agent_63",
+    "State": "Offline",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 2,
+      "Order_Management": 2,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 399.34,
+      "AvgPCS": 5.0
+    },
+    "LastAvailableTs": "2025-11-03T00:07:35.507743"
+  },
+  {
+    "AgentID": "agent_64",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 5,
+      "Upgrades": 4,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 517.51,
+      "AvgPCS": 4.11
+    },
+    "LastAvailableTs": "2025-11-03T15:30:35.507753"
+  },
+  {
+    "AgentID": "agent_65",
+    "State": "Offline",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 5,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 2,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 2,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 417.5,
+      "AvgPCS": 3.34
+    },
+    "LastAvailableTs": "2025-11-03T13:18:35.507763"
+  },
+  {
+    "AgentID": "agent_66",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 4,
+      "Upgrades": 4,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 116.41,
+      "AvgPCS": 5.0
+    },
+    "LastAvailableTs": "2025-11-02T19:30:35.507773"
+  },
+  {
+    "AgentID": "agent_67",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 5,
+      "Sales": 2,
+      "Returns": 5,
+      "Complaints": 4,
+      "Product_Info": 1,
+      "Order_Management": 1,
+      "Installation": 4,
+      "Upgrades": 3,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 576.26,
+      "AvgPCS": 3.6
+    },
+    "LastAvailableTs": "2025-11-03T15:20:35.507782"
+  },
+  {
+    "AgentID": "agent_68",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 1,
+      "Sales": 3,
+      "Returns": 4,
+      "Complaints": 5,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 0,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 395.05,
+      "AvgPCS": 3.07
+    },
+    "LastAvailableTs": "2025-11-03T04:21:35.507793"
+  },
+  {
+    "AgentID": "agent_69",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 5,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 1,
+      "Product_Info": 3,
+      "Order_Management": 5,
+      "Installation": 1,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 471.18,
+      "AvgPCS": 3.37
+    },
+    "LastAvailableTs": "2025-11-03T15:44:35.507804"
+  },
+  {
+    "AgentID": "agent_70",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 2,
+      "Sales": 5,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 175.9,
+      "AvgPCS": 4.96
+    },
+    "LastAvailableTs": "2025-11-03T07:15:35.507813"
+  },
+  {
+    "AgentID": "agent_71",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 4,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 4,
+      "Order_Management": 5,
+      "Installation": 1,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 230.57,
+      "AvgPCS": 3.81
+    },
+    "LastAvailableTs": "2025-11-03T09:43:35.507824"
+  },
+  {
+    "AgentID": "agent_72",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 1,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 595.3,
+      "AvgPCS": 4.47
+    },
+    "LastAvailableTs": "2025-11-03T15:33:35.507836"
+  },
+  {
+    "AgentID": "agent_73",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 4,
+      "Installation": 2,
+      "Upgrades": 2,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 386.84,
+      "AvgPCS": 4.3
+    },
+    "LastAvailableTs": "2025-11-03T15:13:35.507845"
+  },
+  {
+    "AgentID": "agent_74",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 4,
+      "Sales": 4,
+      "Returns": 2,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 3,
+      "Installation": 2,
+      "Upgrades": 2,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 203.73,
+      "AvgPCS": 4.45
+    },
+    "LastAvailableTs": "2025-11-03T15:58:35.507854"
+  },
+  {
+    "AgentID": "agent_75",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 4,
+      "Order_Management": 2,
+      "Installation": 1,
+      "Upgrades": 5,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 164.46,
+      "AvgPCS": 3.44
+    },
+    "LastAvailableTs": "2025-11-03T15:52:35.507864"
+  },
+  {
+    "AgentID": "agent_76",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 4,
+      "Complaints": 4,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 4,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 329.87,
+      "AvgPCS": 3.56
+    },
+    "LastAvailableTs": "2025-11-03T15:14:35.507874"
+  },
+  {
+    "AgentID": "agent_77",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 5,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 345.16,
+      "AvgPCS": 4.0
+    },
+    "LastAvailableTs": "2025-11-03T15:30:35.507885"
+  },
+  {
+    "AgentID": "agent_78",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 1,
+      "Sales": 3,
+      "Returns": 5,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 4,
+      "Installation": 5,
+      "Upgrades": 4,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 3
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 4
+    },
+    "PerfHistory": {
+      "AvgPHT": 152.98,
+      "AvgPCS": 3.77
+    },
+    "LastAvailableTs": "2025-11-03T15:04:35.507895"
+  },
+  {
+    "AgentID": "agent_79",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 2,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 2,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 387.1,
+      "AvgPCS": 3.05
+    },
+    "LastAvailableTs": "2025-11-03T15:40:35.507905"
+  },
+  {
+    "AgentID": "agent_80",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 2,
+      "Sales": 1,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 2,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 416.15,
+      "AvgPCS": 3.03
+    },
+    "LastAvailableTs": "2025-11-03T15:55:35.507915"
+  },
+  {
+    "AgentID": "agent_81",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 1,
+      "Complaints": 1,
+      "Product_Info": 2,
+      "Order_Management": 2,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 76.48,
+      "AvgPCS": 3.33
+    },
+    "LastAvailableTs": "2025-11-03T15:59:35.507924"
+  },
+  {
+    "AgentID": "agent_82",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 5,
+      "Sales": 4,
+      "Returns": 1,
+      "Complaints": 3,
+      "Product_Info": 1,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 497.58,
+      "AvgPCS": 3.53
+    },
+    "LastAvailableTs": "2025-11-03T15:38:35.507934"
+  },
+  {
+    "AgentID": "agent_83",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 2,
+      "Product_Info": 5,
+      "Order_Management": 2,
+      "Installation": 3,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 8
+    },
+    "PerfHistory": {
+      "AvgPHT": 296.98,
+      "AvgPCS": 3.32
+    },
+    "LastAvailableTs": "2025-11-03T12:09:35.507944"
+  },
+  {
+    "AgentID": "agent_84",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 4,
+      "Sales": 5,
+      "Returns": 3,
+      "Complaints": 4,
+      "Product_Info": 5,
+      "Order_Management": 5,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 3,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 106.04,
+      "AvgPCS": 3.9
+    },
+    "LastAvailableTs": "2025-11-02T16:55:35.507954"
+  },
+  {
+    "AgentID": "agent_85",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 3,
+      "Sales": 1,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 1,
+      "Order_Management": 5,
+      "Installation": 2,
+      "Upgrades": 3,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 306.68,
+      "AvgPCS": 3.6
+    },
+    "LastAvailableTs": "2025-11-03T15:35:35.507964"
+  },
+  {
+    "AgentID": "agent_86",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 4,
+      "Sales": 1,
+      "Returns": 5,
+      "Complaints": 5,
+      "Product_Info": 2,
+      "Order_Management": 1,
+      "Installation": 2,
+      "Upgrades": 4,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 498.08,
+      "AvgPCS": 4.41
+    },
+    "LastAvailableTs": "2025-11-03T04:48:35.507974"
+  },
+  {
+    "AgentID": "agent_87",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 3,
+      "Sales": 5,
+      "Returns": 1,
+      "Complaints": 2,
+      "Product_Info": 4,
+      "Order_Management": 1,
+      "Installation": 4,
+      "Upgrades": 2,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 149.5,
+      "AvgPCS": 3.23
+    },
+    "LastAvailableTs": "2025-11-03T15:43:35.507986"
+  },
+  {
+    "AgentID": "agent_88",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 3,
+      "Complaints": 5,
+      "Product_Info": 2,
+      "Order_Management": 1,
+      "Installation": 1,
+      "Upgrades": 4,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 196.26,
+      "AvgPCS": 4.03
+    },
+    "LastAvailableTs": "2025-11-03T15:04:35.507996"
+  },
+  {
+    "AgentID": "agent_89",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 3,
+      "Sales": 2,
+      "Returns": 4,
+      "Complaints": 2,
+      "Product_Info": 5,
+      "Order_Management": 4,
+      "Installation": 4,
+      "Upgrades": 3,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 0,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 528.89,
+      "AvgPCS": 4.63
+    },
+    "LastAvailableTs": "2025-11-03T15:09:35.508006"
+  },
+  {
+    "AgentID": "agent_90",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 2,
+      "Sales": 5,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 2
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 71.58,
+      "AvgPCS": 4.58
+    },
+    "LastAvailableTs": "2025-11-03T15:57:35.508016"
+  },
+  {
+    "AgentID": "agent_91",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 2,
+      "Returns": 2,
+      "Complaints": 3,
+      "Product_Info": 3,
+      "Order_Management": 1,
+      "Installation": 5,
+      "Upgrades": 5,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 248.29,
+      "AvgPCS": 3.19
+    },
+    "LastAvailableTs": "2025-11-03T15:43:35.508025"
+  },
+  {
+    "AgentID": "agent_92",
+    "State": "Break",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 5,
+      "Sales": 4,
+      "Returns": 2,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 5,
+      "Upgrades": 1,
+      "General": 1
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 590.04,
+      "AvgPCS": 4.34
+    },
+    "LastAvailableTs": "2025-11-03T00:36:35.508035"
+  },
+  {
+    "AgentID": "agent_93",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 4,
+      "Sales": 1,
+      "Returns": 3,
+      "Complaints": 3,
+      "Product_Info": 2,
+      "Order_Management": 5,
+      "Installation": 4,
+      "Upgrades": 4,
+      "General": 2
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 255.72,
+      "AvgPCS": 4.42
+    },
+    "LastAvailableTs": "2025-11-03T15:32:35.508045"
+  },
+  {
+    "AgentID": "agent_94",
+    "State": "Busy",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 4,
+      "Sales": 1,
+      "Returns": 4,
+      "Complaints": 3,
+      "Product_Info": 4,
+      "Order_Management": 4,
+      "Installation": 5,
+      "Upgrades": 3,
+      "General": 5
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 2,
+      "Email": 4
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 216.09,
+      "AvgPCS": 3.64
+    },
+    "LastAvailableTs": "2025-11-03T13:21:35.508056"
+  },
+  {
+    "AgentID": "agent_95",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 2,
+      "Technical_Support": 5,
+      "Sales": 3,
+      "Returns": 2,
+      "Complaints": 1,
+      "Product_Info": 1,
+      "Order_Management": 2,
+      "Installation": 1,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 1,
+      "Chat": 1,
+      "Email": 1
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 4,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 455.09,
+      "AvgPCS": 3.26
+    },
+    "LastAvailableTs": "2025-11-03T15:21:35.508066"
+  },
+  {
+    "AgentID": "agent_96",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 3,
+      "Technical_Support": 4,
+      "Sales": 5,
+      "Returns": 5,
+      "Complaints": 1,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 3,
+      "Upgrades": 1,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 2,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 229.03,
+      "AvgPCS": 4.01
+    },
+    "LastAvailableTs": "2025-11-03T15:16:35.508076"
+  },
+  {
+    "AgentID": "agent_97",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 5,
+      "Technical_Support": 1,
+      "Sales": 2,
+      "Returns": 4,
+      "Complaints": 5,
+      "Product_Info": 3,
+      "Order_Management": 2,
+      "Installation": 1,
+      "Upgrades": 5,
+      "General": 4
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 5
+    },
+    "PerfHistory": {
+      "AvgPHT": 315.67,
+      "AvgPCS": 4.73
+    },
+    "LastAvailableTs": "2025-11-03T15:02:35.508086"
+  },
+  {
+    "AgentID": "agent_98",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 4,
+      "Technical_Support": 2,
+      "Sales": 2,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 4,
+      "Order_Management": 3,
+      "Installation": 4,
+      "Upgrades": 3,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 6
+    },
+    "PerfHistory": {
+      "AvgPHT": 107.15,
+      "AvgPCS": 4.43
+    },
+    "LastAvailableTs": "2025-11-03T15:17:35.508095"
+  },
+  {
+    "AgentID": "agent_99",
+    "State": "Available",
+    "SkillProfile": {
+      "Billing": 1,
+      "Technical_Support": 5,
+      "Sales": 1,
+      "Returns": 2,
+      "Complaints": 2,
+      "Product_Info": 5,
+      "Order_Management": 3,
+      "Installation": 1,
+      "Upgrades": 3,
+      "General": 3
+    },
+    "ActiveInteractions": {
+      "Voice": 0,
+      "Chat": 0,
+      "Email": 0
+    },
+    "CapacityLimits": {
+      "Voice_Max": 1,
+      "Chat_Max": 3,
+      "Total_Max": 7
+    },
+    "PerfHistory": {
+      "AvgPHT": 569.42,
+      "AvgPCS": 3.43
+    },
+    "LastAvailableTs": "2025-11-03T15:08:35.508104"
+  }
+]

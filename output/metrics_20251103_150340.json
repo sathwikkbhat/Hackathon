@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-11-03T15:03:40.875472",
+  "total_assignments": 100,
+  "assignment_accuracy": 100.0,
+  "pht_metrics": {
+    "mae": 220.61446469772952,
+    "rmse": 265.24500544003666
+  },
+  "pcs_metrics": {
+    "f1_score": 0.21387218733647306
+  },
+  "latency_metrics": {
+    "avg_latency_ms": 100.95621988934427,
+    "median_latency_ms": 101.1244320563232,
+    "p95_latency_ms": 185.92550961879846,
+    "min_latency_ms": 15.83670388726286,
+    "max_latency_ms": 198.3478144112323
+  },
+  "capacity_violation_rate": 0.0,
+  "fairness_metrics": {
+    "min_assignments_per_agent": 20,
+    "max_assignments_per_agent": 20,
+    "avg_assignments_per_agent": 20.0,
+    "std_assignments_per_agent": 0.0
+  }
+}
